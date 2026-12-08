@@ -1,0 +1,6 @@
+{
+  "name": "CodeAtlas",
+  "description": "Interactive developer learning roadmap with progress tracking, visual prerequisite graphs, syntax-highlighted study notes, and self-checks across HTML, CSS, JavaScript, Python, AI & ML, and Pro Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
